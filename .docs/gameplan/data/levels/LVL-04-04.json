@@ -1,0 +1,351 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-04-04",
+  "chapter": 4,
+  "index": 4,
+  "titleKey": "level.lvl_04_04.title",
+  "title": "The Greatest Launch",
+  "tier": "Expert",
+  "type": "Spectacle",
+  "difficulty": "Expert",
+  "parLaunches": 2,
+  "expectedMinutes": 12.0,
+  "targetFirstTry": "30%",
+  "music": "MUS-008",
+  "storyBefore": "STB-023",
+  "storyAfter": "STB-024",
+  "restoration": "RST-008",
+  "newElement": "Finale combination: two-relay parcel chain, siphoned side port, active Dream Membrane launch and 300 CU Spring Engine core",
+  "teaching": "Wake Channel A to free the side port and throw the parcel; the parcel passes Relay B to open the first gate. Fill the Side Port to open the second gate, launch onto the active Dream Membrane to reach the engine core, then give the engine 300 CU.",
+  "summary": "The whole language in one launch sequence: wake both relay channels, lock the parcel, fill the side port, ride a Dream Membrane to the engine platform and pour 300 CU into the Spring Engine to launch the world's dreams home.",
+  "goalText": "Trigger Relay A and Relay B, lock the parcel, fill the Side Port, reach the engine platform and fill the Spring Engine core with 300 CU.",
+  "layout": "Start floor; middle platform top y=2.4 with siphoned Side Port; first gate at x=12.0 opens when the parcel hits Relay B; second gate at x=15.2 opens when the Side Port fills; active Dream Membrane at (14.8, 2.6) launches Pogo through the second gate to the engine platform top y=4.8; Spring Engine core hangs above the engine platform.",
+  "layoutNote": "The Spring Engine dominates the right side as a giant brass-and-moss heart coil with three 100 CU ring segments. The Dream Membrane and the two gates glow in matching violet when Channel B completes.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 (6.5, 3.6) channel A disables SIPH-01 and launches B1 from (14.8, 3.6) at 9.0 m/s, 45 degrees; B1 passes REL-B1 (16.2, 4.6) channel B which opens GATE-01 (12.0, 2.4, 0.5, 3.6) and activates DM-01 at (14.8, 2.6) normal up; CRADLE-01 (20.6, 2.6); PERCH-02 (11.5, 2.4); PORT-SIDE at (11.0, 3.1) required 100, contact PERCH-02, opens GATE-02 (15.2, 3.0, 0.5, 3.0); PERCH-ENGINE (17.8, 4.8) on platform x=16.5-19.2; PORT-ENGINE at (17.8, 5.5), required 300, contact PERCH-ENGINE, on fill finale.",
+  "solutionText": "Launch 1: charge 65 CU at 42 degrees; pass REL-A1, B1 passes REL-B1 and locks in CRADLE-01, land at PERCH-02. Transfer 100 CU to PORT-SIDE; GATE-02 opens. Launch 2: charge 30 CU at 25 degrees onto active DM-01; the membrane launches Pogo through GATE-02 to PERCH-ENGINE. Transfer 100 + 100 + 100 CU to PORT-ENGINE; the Spring Engine fires and RST-008 + STB-024 play.",
+  "psychRationale": "Competence, autonomy, relatedness and awe: every learned verb contributes, the whole cast is present, and the final act is giving energy rather than defeating anything. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": null,
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        11.5,
+        2.4
+      ]
+    },
+    {
+      "id": "PERCH-ENGINE",
+      "pos": [
+        17.8,
+        4.8
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 5.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 8.6,
+      "y": 1.7,
+      "w": 3.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_engine",
+      "x": 16.5,
+      "y": 4.1,
+      "w": 2.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_cradle",
+      "x": 19.2,
+      "y": 1.9,
+      "w": 2.0,
+      "h": 0.7
+    },
+    {
+      "id": "S_post",
+      "x": 14.2,
+      "y": 3.0,
+      "w": 1.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [
+    {
+      "id": "DM-01",
+      "kind": "dream_membrane",
+      "a": [
+        14.0,
+        2.6
+      ],
+      "b": [
+        15.6,
+        2.6
+      ],
+      "normal": [
+        0.0,
+        1.0
+      ],
+      "requiresChannel": "B"
+    }
+  ],
+  "energyPorts": [
+    {
+      "id": "PORT-SIDE",
+      "name": "Side Port",
+      "pos": [
+        11.0,
+        3.1
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-02"
+      ],
+      "onFill": [
+        "open_gate:GATE-02"
+      ]
+    },
+    {
+      "id": "PORT-ENGINE",
+      "name": "Spring Engine Core",
+      "pos": [
+        17.8,
+        5.5
+      ],
+      "requiredCU": 300,
+      "contactPerches": [
+        "PERCH-ENGINE"
+      ],
+      "onFill": [
+        "finale:greatest_launch"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        6.5,
+        3.6
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    },
+    {
+      "id": "REL-B1",
+      "pos": [
+        16.2,
+        4.6
+      ],
+      "radius": 0.38,
+      "channel": "B"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "deactivate_siphon",
+      "target": "SIPH-01"
+    },
+    {
+      "id": "RR-02",
+      "channel": "A",
+      "action": "launch_body",
+      "target": "B1",
+      "params": {
+        "speed": 9.0,
+        "angleDeg": 45
+      }
+    },
+    {
+      "id": "RR-03",
+      "channel": "B",
+      "action": "open_gate",
+      "target": "GATE-01"
+    },
+    {
+      "id": "RR-04",
+      "channel": "B",
+      "action": "activate_membrane",
+      "target": "DM-01"
+    }
+  ],
+  "sockets": [],
+  "bodies": [
+    {
+      "id": "B1",
+      "kind": "engine_parcel",
+      "pos": [
+        14.8,
+        3.6
+      ],
+      "radius": 0.25
+    }
+  ],
+  "cradles": [
+    {
+      "id": "CRADLE-01",
+      "pos": [
+        20.6,
+        2.6
+      ],
+      "radius": 0.55,
+      "matchesBody": "B1"
+    }
+  ],
+  "siphons": [
+    {
+      "id": "SIPH-01",
+      "pos": [
+        11.5,
+        3.4
+      ],
+      "radius": 2.0,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "A"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        12.0,
+        2.4,
+        0.5,
+        3.6
+      ],
+      "initiallyOpen": false
+    },
+    {
+      "id": "GATE-02",
+      "rect": [
+        15.2,
+        3.0,
+        0.5,
+        3.0
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-SIDE",
+      "PORT-ENGINE"
+    ],
+    "requiredCradles": [
+      "CRADLE-01"
+    ],
+    "requiredRelays": [
+      "REL-A1",
+      "REL-B1"
+    ],
+    "requirePogoEnd": false
+  },
+  "completion": {
+    "type": "finale",
+    "character": null,
+    "restoration": "RST-008",
+    "label": "The Greatest Launch"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 65,
+      "angleDeg": 42
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-B1",
+      "by": "body:B1"
+    },
+    {
+      "op": "cradle",
+      "cradle": "CRADLE-01",
+      "body": "B1"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-SIDE",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 30,
+      "angleDeg": 25
+    },
+    {
+      "op": "pad_bounce",
+      "pad": "DM-01"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-ENGINE"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ENGINE",
+      "amountCU": 100,
+      "at": "PERCH-ENGINE"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ENGINE",
+      "amountCU": 100,
+      "at": "PERCH-ENGINE"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ENGINE",
+      "amountCU": 100,
+      "at": "PERCH-ENGINE"
+    }
+  ]
+}

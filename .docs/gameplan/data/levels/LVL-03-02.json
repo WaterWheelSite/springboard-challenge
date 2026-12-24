@@ -1,0 +1,255 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-03-02",
+  "chapter": 3,
+  "index": 2,
+  "titleKey": "level.lvl_03_02.title",
+  "title": "The Heart Asleep",
+  "tier": "Hard",
+  "type": "Story",
+  "difficulty": "Hard",
+  "parLaunches": 2,
+  "expectedMinutes": 7.5,
+  "targetFirstTry": "50%",
+  "music": "MUS-005",
+  "storyBefore": "STB-014",
+  "storyAfter": "STB-015",
+  "restoration": "RST-005",
+  "newElement": "Two-lobe Heart Port (2 x 150 CU), each lobe under its own Siphon Root and Relay Channel",
+  "teaching": "Each heart lobe needs 150 CU and each contact perch is inside a different Siphon Root's pull. Trigger Relay A on the first arc to free the left lobe, then Relay B on the second arc to free the right lobe.",
+  "summary": "Odo sleeps because his heart spring is split into two siphoned lobes. Pogo switches off both roots via different relay channels, fills each 150 CU lobe and wakes the giant gently.",
+  "goalText": "Fill both 150 CU Heart Port lobes and wake Odo.",
+  "layout": "Left floor with left heart contact perch under SIPH-L; right floating platform at top y=3.5 with right heart contact perch under SIPH-R; two relay switches sit high along the two flight arcs.",
+  "layoutNote": "Odo's huge heart spring sits between the islands; left lobe glows coral, right lobe violet-sky. Each lobe shows two 75 CU segment marks and a small 150 CU label icon.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 (4.6, 4.2) channel A disables SIPH-L; PERCH-L (6.6, 1.2), SIPH-L at (6.6, 2.2) r=2.0, PORT-ODO-L at (8.2, 2.5) required 150, contact PERCH-L; REL-B1 (10.8, 5.0) channel B disables SIPH-R; PERCH-R (16.1, 3.5), SIPH-R at (16.0, 4.5) r=2.0, PORT-ODO-R at (14.9, 4.0) required 150, contact PERCH-R.",
+  "solutionText": "Launch 1: charge 45 CU at 70 degrees; pass REL-A1, land at PERCH-L; transfer 100 + 50 CU to PORT-ODO-L. Launch 2: charge 70 CU at 55 degrees; pass REL-B1, land at PERCH-R; transfer 100 + 50 CU to PORT-ODO-R; Odo wakes and RST-005 plays.",
+  "psychRationale": "Relatedness and mastery: the player literally recharges a giant's divided heart through two acts of care, and the midpoint reveal rewards completion. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": null,
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-L",
+      "pos": [
+        6.6,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-R",
+      "pos": [
+        16.1,
+        3.5
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_floor",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 6.9,
+      "h": 0.7
+    },
+    {
+      "id": "S_right",
+      "x": 13.8,
+      "y": 2.8,
+      "w": 4.0,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-ODO-L",
+      "name": "Odo's Left Heart Lobe",
+      "pos": [
+        8.2,
+        2.5
+      ],
+      "requiredCU": 150,
+      "contactPerches": [
+        "PERCH-L"
+      ],
+      "onFill": [
+        "heart_lobe:left"
+      ]
+    },
+    {
+      "id": "PORT-ODO-R",
+      "name": "Odo's Right Heart Lobe",
+      "pos": [
+        14.9,
+        4.0
+      ],
+      "requiredCU": 150,
+      "contactPerches": [
+        "PERCH-R"
+      ],
+      "onFill": [
+        "heart_lobe:right"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        4.6,
+        4.2
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    },
+    {
+      "id": "REL-B1",
+      "pos": [
+        10.8,
+        5.0
+      ],
+      "radius": 0.38,
+      "channel": "B"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "deactivate_siphon",
+      "target": "SIPH-L"
+    },
+    {
+      "id": "RR-02",
+      "channel": "B",
+      "action": "deactivate_siphon",
+      "target": "SIPH-R"
+    }
+  ],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [
+    {
+      "id": "SIPH-L",
+      "pos": [
+        6.6,
+        2.2
+      ],
+      "radius": 2.0,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "A"
+    },
+    {
+      "id": "SIPH-R",
+      "pos": [
+        16.0,
+        4.5
+      ],
+      "radius": 2.0,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "B"
+    }
+  ],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-ODO-L",
+      "PORT-ODO-R"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [
+      "REL-A1",
+      "REL-B1"
+    ],
+    "requirePogoEnd": false
+  },
+  "completion": {
+    "type": "heart_awake",
+    "character": "CH-04",
+    "restoration": "RST-005",
+    "label": "Odo's heart wakes"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 45,
+      "angleDeg": 70
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-L"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ODO-L",
+      "amountCU": 100,
+      "at": "PERCH-L"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ODO-L",
+      "amountCU": 50,
+      "at": "PERCH-L"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 70,
+      "angleDeg": 55
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-B1",
+      "by": "pogo"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-R"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ODO-R",
+      "amountCU": 100,
+      "at": "PERCH-R"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ODO-R",
+      "amountCU": 50,
+      "at": "PERCH-R"
+    }
+  ]
+}

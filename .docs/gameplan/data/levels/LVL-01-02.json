@@ -1,0 +1,162 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-01-02",
+  "chapter": 1,
+  "index": 2,
+  "titleKey": "level.lvl_01_02.title",
+  "title": "Pass It On",
+  "tier": "Tutorial",
+  "type": "Tutorial",
+  "difficulty": "Tutorial",
+  "parLaunches": 1,
+  "expectedMinutes": 2.5,
+  "targetFirstTry": "92%",
+  "music": "MUS-003",
+  "storyBefore": "STB-003",
+  "storyAfter": null,
+  "restoration": null,
+  "newElement": "Energy transfer, Energy Ports, segmented fill and port-opened gates",
+  "teaching": "Charge Pogo beside the Dream Bulb, press Transfer to send the stored energy into the port, watch the gate open, then launch through the doorway to the End Blossom.",
+  "summary": "A closed gate blocks the doorway until Pogo fills a Dream Bulb with 100 CU; one launch then reaches the far perch.",
+  "goalText": "Fill the Dream Bulb so the doorway gate opens, then reach the End Blossom.",
+  "layout": "Left charge room with floor, a brass doorway wall at x=10.5, and a closed Launch Gate blocking the doorway. The far End floor lies beyond the doorway.",
+  "layoutNote": "The Dream Bulb floats above Pogo's start perch at chest height so the Transfer prompt has no ambiguity. Gate and doorway share a mint outline when open.",
+  "objectsDetail": "START at (6.0, 1.2); PORT-01 Dream Bulb at (6.0, 1.9), required 100 CU, contact perch START; it opens GATE-01 at (10.5, 2.2, 0.6, 1.0). END at (17.7, 1.2).",
+  "solutionText": "Transfer 100 CU into PORT-01 from START; GATE-01 opens; launch with charge 70 CU at 35 degrees through the doorway and land on END.",
+  "psychRationale": "Competence and relatedness: giving energy to a dormant object makes the world respond visibly, reinforcing cause and effect. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      6.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      17.7,
+      1.2
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        6.0,
+        1.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        17.7,
+        1.2
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_floor",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 20.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_wall_low",
+      "x": 10.5,
+      "y": 1.2,
+      "w": 0.6,
+      "h": 1.0
+    },
+    {
+      "id": "S_wall_high",
+      "x": 10.5,
+      "y": 3.2,
+      "w": 0.6,
+      "h": 4.8
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-01",
+      "name": "Dream Bulb",
+      "pos": [
+        6.0,
+        1.9
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "START"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    }
+  ],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        10.5,
+        2.2,
+        0.6,
+        1.0
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-01"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Doorway opened"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "transfer",
+      "port": "PORT-01",
+      "amountCU": 100,
+      "at": "START"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 70,
+      "angleDeg": 35
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

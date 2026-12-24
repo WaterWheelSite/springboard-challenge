@@ -1,0 +1,178 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-02-03",
+  "chapter": 2,
+  "index": 3,
+  "titleKey": "level.lvl_02_03.title",
+  "title": "Seed Over the Gap",
+  "tier": "Medium",
+  "type": "Story",
+  "difficulty": "Medium",
+  "parLaunches": 2,
+  "expectedMinutes": 5.0,
+  "targetFirstTry": "70%",
+  "music": "MUS-004",
+  "storyBefore": "STB-010",
+  "storyAfter": "STB-011",
+  "restoration": "RST-003",
+  "newElement": "Two-contact 200 CU Dream Port: fill one half at the left garden, one half at the middle garden",
+  "teaching": "The Dream Planter needs 200 CU. Fill 100 CU from the left contact perch, launch to the middle contact perch, and send the second 100 CU to launch Sprig into the floating garden.",
+  "summary": "Sprig's Dream Planter has two brass contacts on two islands. Pogo fills both halves, then watches Sprig launch and grow into a bridge tree linking the islands.",
+  "goalText": "Fill Sprig's Dream Planter with 200 CU across its two contact perches.",
+  "layout": "Left island with first contact perch; a 4.5 m wide middle island at top y=3.0 with the second contact perch; the floating garden and Sprig's launching cradle sit high right as a scripted destination.",
+  "layoutNote": "The planter shows two 100-CU ring halves; the first half stays lit as Pogo travels. Mid island has a soft amber landing pad.",
+  "objectsDetail": "START (2.0, 1.2); PERCH-01 (6.0, 1.2) and PERCH-02 (13.2, 3.0) both contact PORT-SPRIG; PORT-SPRIG Dream Planter at (9.8, 3.4), required 200 CU, on fill dream_launch CH-03; middle island S_mid top 3.0.",
+  "solutionText": "Launch 1: charge 31 CU at 25 degrees to PERCH-01; transfer 100 CU to PORT-SPRIG. Launch 2: charge 55 CU at 50 degrees to PERCH-02; transfer 100 CU; Sprig launches and RST-003 plays.",
+  "psychRationale": "Autonomy and relatedness: splitting a shared goal across two places makes the island itself part of Sprig's dream. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": null,
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-01",
+      "pos": [
+        6.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        13.2,
+        3.0
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 6.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 10.5,
+      "y": 2.3,
+      "w": 4.5,
+      "h": 0.7
+    }
+  ],
+  "pads": [
+    {
+      "id": "AM-02",
+      "kind": "still_amber",
+      "a": [
+        11.2,
+        3.0
+      ],
+      "b": [
+        14.6,
+        3.0
+      ],
+      "normal": [
+        0.0,
+        1.0
+      ],
+      "requiresChannel": null
+    }
+  ],
+  "energyPorts": [
+    {
+      "id": "PORT-SPRIG",
+      "name": "Sprig's Dream Planter",
+      "pos": [
+        9.8,
+        3.4
+      ],
+      "requiredCU": 200,
+      "contactPerches": [
+        "PERCH-01",
+        "PERCH-02"
+      ],
+      "onFill": [
+        "dream_launch:CH-03"
+      ]
+    }
+  ],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-SPRIG"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": false
+  },
+  "completion": {
+    "type": "dream_launch",
+    "character": "CH-03",
+    "restoration": "RST-003",
+    "label": "Sprig blooms into a bridge"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 31,
+      "angleDeg": 25
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-01"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-SPRIG",
+      "amountCU": 100,
+      "at": "PERCH-01"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 55,
+      "angleDeg": 50
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-SPRIG",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    }
+  ]
+}

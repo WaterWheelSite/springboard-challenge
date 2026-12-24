@@ -1,0 +1,159 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-01-03",
+  "chapter": 1,
+  "index": 3,
+  "titleKey": "level.lvl_01_03.title",
+  "title": "A Pocket of Spring",
+  "tier": "Easy",
+  "type": "Standard",
+  "difficulty": "Easy",
+  "parLaunches": 2,
+  "expectedMinutes": 3.5,
+  "targetFirstTry": "88%",
+  "music": "MUS-003",
+  "storyBefore": "STB-004",
+  "storyAfter": null,
+  "restoration": null,
+  "newElement": "Pocket Spring placement, Setter Sockets and fixed-vector socket launches",
+  "teaching": "Launch to the Setter Post, place your Pocket Spring into the nearby socket, then hop onto the spring to ride its arrow across the gap.",
+  "summary": "A wide gap needs a placed Pocket Spring: land at the Setter Post, mount the spring, and let its fixed arrow launch Pogo to the high right platform.",
+  "goalText": "Place the Pocket Spring in SOCK-01 and ride it to the End Blossom across the gap.",
+  "layout": "Left workshop floor ends at x=12.0 above an open gap; the End platform floats at x=17.0-21.2, top y=4.0. A Setter Post and empty socket sit on the left floor.",
+  "layoutNote": "The empty socket has a dashed spring outline and a faint directional arrow; placed spring shows the same arrow glowing. Gap below has a soft cream cloud floor rather than spikes.",
+  "objectsDetail": "START at (2.0, 1.2); PERCH-PLACE at (8.8, 1.2); SOCK-01 at (9.7, 1.2), launch 45 degrees at 14.5 m/s, near PERCH-PLACE; END at (18.5, 4.0). setterKits=1.",
+  "solutionText": "Launch 1: charge 48 CU at 50 degrees to land at PERCH-PLACE. Place Pocket Spring in SOCK-01. Launch 2: charge 15 CU at 10 degrees onto the spring; the socket launches Pogo at 45 degrees, 14.5 m/s to END.",
+  "psychRationale": "Autonomy and competence: choosing where a portable spring goes turns the level into a small route-design decision. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      18.5,
+      4.0
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 1,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-PLACE",
+      "pos": [
+        8.8,
+        1.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        18.5,
+        4.0
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 11.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 17.0,
+      "y": 3.3,
+      "w": 4.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [
+    {
+      "id": "SOCK-01",
+      "pos": [
+        9.7,
+        1.2
+      ],
+      "launchAngleDeg": 45,
+      "launchSpeed": 14.5,
+      "radius": 0.6,
+      "nearPerches": [
+        "PERCH-PLACE"
+      ]
+    }
+  ],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Gap crossed"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 48,
+      "angleDeg": 50
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-PLACE"
+    },
+    {
+      "op": "place",
+      "socket": "SOCK-01",
+      "at": "PERCH-PLACE"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 15,
+      "angleDeg": 10
+    },
+    {
+      "op": "socket_bounce",
+      "socket": "SOCK-01"
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

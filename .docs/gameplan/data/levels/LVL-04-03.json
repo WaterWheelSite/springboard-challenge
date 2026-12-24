@@ -1,0 +1,342 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-04-03",
+  "chapter": 4,
+  "index": 3,
+  "titleKey": "level.lvl_04_03.title",
+  "title": "Every Little Push",
+  "tier": "Expert",
+  "type": "Standard",
+  "difficulty": "Expert",
+  "parLaunches": 3,
+  "expectedMinutes": 9.5,
+  "targetFirstTry": "34%",
+  "music": "MUS-006",
+  "storyBefore": "STB-022",
+  "storyAfter": null,
+  "restoration": null,
+  "newElement": "Mastery remix of every tool: relay chain, siphon, port gate, Pocket Spring and a timed parcel cradle",
+  "teaching": "Wake Relay A; the parcel passes Relay B to lock its cradle and open the far gate. Fill the port to open the first gate, land at the far platform, place your Pocket Spring and ride it through the far gate to the End Blossom.",
+  "summary": "The last practice chamber before the engine combines all verbs: a two-relay parcel chain, a siphoned port, two gates and a Pocket Spring finish.",
+  "goalText": "Trigger Relay A and Relay B, lock the parcel, fill the port and ride a placed Pocket Spring to the End Blossom.",
+  "layout": "Start floor; middle platform top y=2.4 with siphoned port; first gate at x=12.0 blocks far platform top y=3.2; socket near far platform edge; second gate at x=18.4 blocks the high End shelf top y=4.5; parcel cradle on a lower detached shelf.",
+  "layoutNote": "Every mechanism has a clear silhouette in reading order left to right. The lower cradle shelf sits below the End shelf so the parcel arc and Pogo's final arc visually cross without colliding.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 (6.5, 3.6) channel A launches B1 from (14.8, 3.6) at 9.0 m/s, 45 degrees; B1 passes REL-B1 (16.2, 4.6) channel B (opens GATE-02); CRADLE-01 (20.6, 2.6); PERCH-02 (11.5, 2.4); SIPH-01 (11.5, 3.4 r=2.0) disabled by A; PORT-01 (11.0, 3.1) required 100, contact PERCH-02, opens GATE-01 (12.0, 2.4, 0.5, 3.6); PERCH-03 (16.4, 3.2) on far platform x=13.6-17.2; SOCK-01 (17.0, 3.2), launch 50 degrees, 9.5 m/s, near PERCH-03; GATE-02 (18.4, 3.2, 0.5, 2.8); END (20.8, 4.5); setterKits=1.",
+  "solutionText": "Launch 1: charge 65 CU at 42 degrees; pass REL-A1, B1 passes REL-B1 and locks in CRADLE-01, land at PERCH-02. Transfer 100 CU to PORT-01; GATE-01 opens. Launch 2: charge 40 CU at 42 degrees through GATE-01 to PERCH-03. Place SOCK-01. Launch 3: charge 15 CU at 10 degrees onto the spring; socket launches Pogo at 50 degrees, 9.5 m/s through GATE-02 to END.",
+  "psychRationale": "Mastery and autonomy: no new rules are introduced, so success feels like owning the game's whole language. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      20.8,
+      4.5
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 1,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        11.5,
+        2.4
+      ]
+    },
+    {
+      "id": "PERCH-03",
+      "pos": [
+        16.4,
+        3.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        20.8,
+        4.5
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 5.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 8.6,
+      "y": 1.7,
+      "w": 3.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_far",
+      "x": 13.6,
+      "y": 2.5,
+      "w": 3.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 18.8,
+      "y": 3.8,
+      "w": 2.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_cradle",
+      "x": 19.2,
+      "y": 1.9,
+      "w": 2.0,
+      "h": 0.7
+    },
+    {
+      "id": "S_post",
+      "x": 14.2,
+      "y": 3.0,
+      "w": 1.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-01",
+      "name": "Practice Port",
+      "pos": [
+        11.0,
+        3.1
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-02"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        6.5,
+        3.6
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    },
+    {
+      "id": "REL-B1",
+      "pos": [
+        16.2,
+        4.6
+      ],
+      "radius": 0.38,
+      "channel": "B"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "deactivate_siphon",
+      "target": "SIPH-01"
+    },
+    {
+      "id": "RR-02",
+      "channel": "A",
+      "action": "launch_body",
+      "target": "B1",
+      "params": {
+        "speed": 9.0,
+        "angleDeg": 45
+      }
+    },
+    {
+      "id": "RR-03",
+      "channel": "B",
+      "action": "open_gate",
+      "target": "GATE-02"
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOCK-01",
+      "pos": [
+        17.0,
+        3.2
+      ],
+      "launchAngleDeg": 50,
+      "launchSpeed": 9.5,
+      "radius": 0.6,
+      "nearPerches": [
+        "PERCH-03"
+      ]
+    }
+  ],
+  "bodies": [
+    {
+      "id": "B1",
+      "kind": "practice_parcel",
+      "pos": [
+        14.8,
+        3.6
+      ],
+      "radius": 0.25
+    }
+  ],
+  "cradles": [
+    {
+      "id": "CRADLE-01",
+      "pos": [
+        20.6,
+        2.6
+      ],
+      "radius": 0.55,
+      "matchesBody": "B1"
+    }
+  ],
+  "siphons": [
+    {
+      "id": "SIPH-01",
+      "pos": [
+        11.5,
+        3.4
+      ],
+      "radius": 2.0,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "A"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        12.0,
+        2.4,
+        0.5,
+        3.6
+      ],
+      "initiallyOpen": false
+    },
+    {
+      "id": "GATE-02",
+      "rect": [
+        18.4,
+        3.2,
+        0.5,
+        2.8
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-01"
+    ],
+    "requiredCradles": [
+      "CRADLE-01"
+    ],
+    "requiredRelays": [
+      "REL-A1",
+      "REL-B1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Last practice chamber cleared"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 65,
+      "angleDeg": 42
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-B1",
+      "by": "body:B1"
+    },
+    {
+      "op": "cradle",
+      "cradle": "CRADLE-01",
+      "body": "B1"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-01",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 40,
+      "angleDeg": 42
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-03"
+    },
+    {
+      "op": "place",
+      "socket": "SOCK-01",
+      "at": "PERCH-03"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 15,
+      "angleDeg": 10
+    },
+    {
+      "op": "socket_bounce",
+      "socket": "SOCK-01"
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

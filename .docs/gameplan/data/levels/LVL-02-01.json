@@ -1,0 +1,137 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-02-01",
+  "chapter": 2,
+  "index": 1,
+  "titleKey": "level.lvl_02_01.title",
+  "title": "The Bird Who Forgot",
+  "tier": "Medium",
+  "type": "Story",
+  "difficulty": "Medium",
+  "parLaunches": 1,
+  "expectedMinutes": 4.0,
+  "targetFirstTry": "80%",
+  "music": "MUS-004",
+  "storyBefore": "STB-007",
+  "storyAfter": "STB-008",
+  "restoration": "RST-002",
+  "newElement": "Dream Launch: filling a Dream Spring port launches a creature safely along a scripted arc",
+  "teaching": "Reach the Spring Heart contact perch beside Pip's giant spring, charge fully and transfer 100 CU; the spring sends Pip gliding to the Cloud Nest.",
+  "summary": "Pip sits on a giant dormant spring. Pogo launches across the first islet to the Spring Heart perch and fills it, launching Pip home to the Cloud Nest.",
+  "goalText": "Fill Pip's Spring Heart with 100 CU and launch her to the Cloud Nest.",
+  "layout": "Three floating islets: start islet left with floor; Pip's giant spring and Spring Heart contact perch on the same lower islet to the right; Cloud Nest high on the far right as a scripted destination.",
+  "layoutNote": "The Spring Heart port is a coral heart-shaped bulb above the contact perch. Pip's launch arc is a scripted golden ribbon; it cannot miss and needs no input during flight.",
+  "objectsDetail": "START (2.0, 1.2); PERCH-01 (6.0, 1.2); PORT-PIP Spring Heart at (6.2, 1.9), required 100 CU, contact PERCH-01; on fill dream_launch CH-02; Pip visual spring at (15.5, 2.8), Cloud Nest at (19.0, 6.2).",
+  "solutionText": "Launch 1: charge 31 CU at 25 degrees to land at PERCH-01. Transfer 100 CU into PORT-PIP; Pip launches to the Cloud Nest and RST-002 plays.",
+  "psychRationale": "Relatedness and competence: the player's stored energy directly enables another character's long-held dream, pairing mastery with warmth. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": null,
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-01",
+      "pos": [
+        6.0,
+        1.2
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 6.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_pip_islet",
+      "x": 10.5,
+      "y": 2.1,
+      "w": 4.5,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-PIP",
+      "name": "Pip's Spring Heart",
+      "pos": [
+        6.2,
+        1.9
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-01"
+      ],
+      "onFill": [
+        "dream_launch:CH-02"
+      ]
+    }
+  ],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-PIP"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": false
+  },
+  "completion": {
+    "type": "dream_launch",
+    "character": "CH-02",
+    "restoration": "RST-002",
+    "label": "Pip flies to the Cloud Nest"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 31,
+      "angleDeg": 25
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-01"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-PIP",
+      "amountCU": 100,
+      "at": "PERCH-01"
+    }
+  ]
+}

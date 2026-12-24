@@ -1,0 +1,205 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-01-04",
+  "chapter": 1,
+  "index": 4,
+  "titleKey": "level.lvl_01_04.title",
+  "title": "The Waking Bell",
+  "tier": "Medium",
+  "type": "Story",
+  "difficulty": "Medium",
+  "parLaunches": 2,
+  "expectedMinutes": 5.0,
+  "targetFirstTry": "72%",
+  "music": "MUS-003",
+  "storyBefore": "STB-005",
+  "storyAfter": "STB-006",
+  "restoration": "RST-001",
+  "newElement": "Relay Switches, Relay Channels, Relay Launchers and a movable Bell Clapper",
+  "teaching": "Pass through the glowing Channel A relay in mid-flight; it launches the Bell Clapper from its home spring into the bell cradle while Pogo lands on the middle shelf.",
+  "summary": "The workshop's Waking Bell needs its clapper. One launch through a relay triggers the spring that throws the clapper into the bell, then a second launch reaches the bell shelf.",
+  "goalText": "Trigger Relay A so the Bell Clapper locks into the bell cradle, then reach the End Blossom.",
+  "layout": "Tall workshop hall with start floor at left, a middle shelf at top y=4.7, and the bell shelf at top y=5.7. The bell cradle hangs high right; the clapper rests on a relay launcher post.",
+  "layoutNote": "Channel A uses coral colour plus triangle marks everywhere (switch, launcher, moving clapper trail). The bell is the visual landmark at the top right.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 at (8.0, 5.0), channel A; REL-A1 receiver RR-01 launches B1 (bell_clapper) from its home spring at (13.0, 2.2) at 65 degrees, 13.5 m/s; CRADLE-01 at (16.3, 6.5) locks B1; PERCH-02 at (11.6, 4.7); END at (19.5, 5.7).",
+  "solutionText": "Launch 1: charge 75 CU at 50 degrees; pass through REL-A1, which launches the clapper into CRADLE-01; land at PERCH-02. Launch 2: charge 55 CU at 50 degrees to END.",
+  "psychRationale": "Competence and curiosity: one launch causes a visible chain beyond Pogo, making the world feel alive and responsive. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.5,
+      5.7
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        11.6,
+        4.7
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.5,
+        5.7
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_floor",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 20.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 10.4,
+      "y": 4.0,
+      "w": 3.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 17.0,
+      "y": 5.0,
+      "w": 4.2,
+      "h": 0.7
+    },
+    {
+      "id": "S_post",
+      "x": 12.5,
+      "y": 1.2,
+      "w": 1.0,
+      "h": 1.0
+    }
+  ],
+  "pads": [],
+  "energyPorts": [],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        8.0,
+        5.0
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "launch_body",
+      "target": "B1",
+      "params": {
+        "speed": 13.5,
+        "angleDeg": 65
+      }
+    }
+  ],
+  "sockets": [],
+  "bodies": [
+    {
+      "id": "B1",
+      "kind": "bell_clapper",
+      "pos": [
+        13.0,
+        2.2
+      ],
+      "radius": 0.25
+    }
+  ],
+  "cradles": [
+    {
+      "id": "CRADLE-01",
+      "pos": [
+        16.3,
+        6.5
+      ],
+      "radius": 0.55,
+      "matchesBody": "B1"
+    }
+  ],
+  "siphons": [],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [],
+    "requiredCradles": [
+      "CRADLE-01"
+    ],
+    "requiredRelays": [
+      "REL-A1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "story_restore",
+    "character": null,
+    "restoration": "RST-001",
+    "label": "The Waking Bell rings"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 75,
+      "angleDeg": 50
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "cradle",
+      "cradle": "CRADLE-01",
+      "body": "B1"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 55,
+      "angleDeg": 50
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

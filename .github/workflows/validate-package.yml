@@ -1,0 +1,20 @@
+name: Validate Springboard Challenge Design Package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify canonical level solutions (event-level replay)
+        run: python tools/verify_level_solutions.py
+      - name: Validate package, registers, prompts and traceability
+        run: python tools/validate_package.py

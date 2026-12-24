@@ -1,0 +1,206 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-02-04",
+  "chapter": 2,
+  "index": 4,
+  "titleKey": "level.lvl_02_04.title",
+  "title": "The Bridge That Grew",
+  "tier": "Hard",
+  "type": "Spectacle",
+  "difficulty": "Hard",
+  "parLaunches": 2,
+  "expectedMinutes": 6.5,
+  "targetFirstTry": "58%",
+  "music": "MUS-004",
+  "storyBefore": null,
+  "storyAfter": "STB-012",
+  "restoration": "RST-004",
+  "newElement": "Dream Membrane pad: dormant and non-colliding until Relay Channel B wakes it; +6.0 m/s launch boost",
+  "teaching": "Pass through Relay B to wake the Dream Membrane and extend the flower bridge; then launch onto the active membrane for its strong boost to the high End shelf.",
+  "summary": "A dormant Dream Membrane floats between the bridge islands. Pogo wakes Channel B during the first launch, lands on the middle island, then uses the bright membrane launch to reach the End shelf.",
+  "goalText": "Trigger Relay B to wake the Dream Membrane, then bounce from the membrane to the End Blossom.",
+  "layout": "Start island left; middle island at top y=2.2; dormant Dream Membrane pad at (16.5, 2.7); End shelf high right at top y=4.8. The river-bridge grows when Channel B fires.",
+  "layoutNote": "Dormant membrane is a translucent outline with a closed-eye motif; active membrane shows a glowing violet-sky wave and open-eye motif. Channel B uses violet colour plus star marks.",
+  "objectsDetail": "START (2.0, 1.2); REL-B1 at (8.5, 3.9), channel B; RR-01 activates membrane DM-01 (requires channel B), RR-02 extends bridge BR-01; DM-01 at (16.5, 2.7) normal up; PERCH-02 at (13.0, 2.2); END at (19.5, 4.8).",
+  "solutionText": "Launch 1: charge 70 CU at 42 degrees; pass REL-B1 and land at PERCH-02. Launch 2: charge 30 CU at 30 degrees onto active DM-01; its boost carries Pogo to END.",
+  "psychRationale": "Curiosity and competence: waking a hidden surface and then riding it gives a two-beat insight and a spectacular payoff. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.5,
+      4.8
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        13.0,
+        2.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.5,
+        4.8
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 6.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 10.5,
+      "y": 1.5,
+      "w": 4.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 18.0,
+      "y": 4.1,
+      "w": 3.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [
+    {
+      "id": "DM-01",
+      "kind": "dream_membrane",
+      "a": [
+        15.7,
+        2.7
+      ],
+      "b": [
+        17.3,
+        2.7
+      ],
+      "normal": [
+        0.0,
+        1.0
+      ],
+      "requiresChannel": "B"
+    }
+  ],
+  "energyPorts": [],
+  "relays": [
+    {
+      "id": "REL-B1",
+      "pos": [
+        8.5,
+        3.9
+      ],
+      "radius": 0.38,
+      "channel": "B"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "B",
+      "action": "activate_membrane",
+      "target": "DM-01"
+    },
+    {
+      "id": "RR-02",
+      "channel": "B",
+      "action": "extend_bridge",
+      "target": "BR-01"
+    }
+  ],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [],
+  "bridges": [
+    {
+      "id": "BR-01",
+      "rect": [
+        15.0,
+        1.5,
+        2.7,
+        0.7
+      ],
+      "initiallyExtended": false
+    }
+  ],
+  "goal": {
+    "requiredPorts": [],
+    "requiredCradles": [],
+    "requiredRelays": [
+      "REL-B1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "story_restore",
+    "character": null,
+    "restoration": "RST-004",
+    "label": "The island clockwork wakes"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 70,
+      "angleDeg": 42
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-B1",
+      "by": "pogo"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 30,
+      "angleDeg": 30
+    },
+    {
+      "op": "pad_bounce",
+      "pad": "DM-01"
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

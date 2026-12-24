@@ -1,0 +1,232 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-04-01",
+  "chapter": 4,
+  "index": 1,
+  "titleKey": "level.lvl_04_01.title",
+  "title": "The Tinker's Workshop",
+  "tier": "Medium",
+  "type": "Story",
+  "difficulty": "Medium",
+  "parLaunches": 3,
+  "expectedMinutes": 6.0,
+  "targetFirstTry": "64%",
+  "music": "MUS-006",
+  "storyBefore": "STB-019",
+  "storyAfter": "STB-020",
+  "restoration": "RST-007",
+  "newElement": "Two-stage machine: sequential Energy Ports (100 CU Bellows, then 200 CU Engine) each open the next gate",
+  "teaching": "Fill the Bellows Port to open the first gate, launch through to the Engine platform, fill the 200 CU Engine Port with two transfers, then launch through its gate to the End Blossom.",
+  "summary": "Fen's workshop has two linked machine ports. Waking the 100 CU Bellows opens the first gate; waking the 200 CU Engine opens the second and restores the workshop.",
+  "goalText": "Fill both machine ports and reach the End Blossom.",
+  "layout": "Left start floor with Bellows Port; first gate blocks the middle Engine platform at top y=2.6; second gate blocks the right End platform at top y=3.4.",
+  "layoutNote": "Both ports are round brass machine intakes with segmented rings; each linked gate shows the same ring motif and opens with a warm gear-turn animation.",
+  "objectsDetail": "START (2.0, 1.2); PERCH-01 (5.9, 1.2); PORT-01 Bellows at (5.9, 1.9), required 100, contact PERCH-01, opens GATE-01 (8.2, 1.2, 0.5, 5.0); PERCH-02 (14.0, 2.6); PORT-02 Engine at (13.8, 3.3), required 200, contact PERCH-02, opens GATE-02 (16.2, 2.6, 0.5, 3.6); END (19.5, 3.4).",
+  "solutionText": "Launch 1: charge 31 CU at 25 degrees to PERCH-01; transfer 100 CU to PORT-01; GATE-01 opens. Launch 2: charge 60 CU at 45 degrees through the gate to PERCH-02; transfer 100 + 100 CU to PORT-02; GATE-02 opens. Launch 3: charge 45 CU at 35 degrees through the gate to END; RST-007 plays.",
+  "psychRationale": "Competence and relatedness: waking Fen's neglected machines gives the inventor a visible reason to hope and sets up the finale. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.5,
+      3.4
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-01",
+      "pos": [
+        5.9,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        14.0,
+        2.6
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.5,
+        3.4
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 5.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 9.5,
+      "y": 1.9,
+      "w": 5.3,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 17.5,
+      "y": 2.7,
+      "w": 3.7,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-01",
+      "name": "Bellows Port",
+      "pos": [
+        5.9,
+        1.9
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-01"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    },
+    {
+      "id": "PORT-02",
+      "name": "Engine Port",
+      "pos": [
+        13.8,
+        3.3
+      ],
+      "requiredCU": 200,
+      "contactPerches": [
+        "PERCH-02"
+      ],
+      "onFill": [
+        "open_gate:GATE-02"
+      ]
+    }
+  ],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        8.2,
+        1.2,
+        0.5,
+        5.0
+      ],
+      "initiallyOpen": false
+    },
+    {
+      "id": "GATE-02",
+      "rect": [
+        16.2,
+        2.6,
+        0.5,
+        3.6
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-01",
+      "PORT-02"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "story_restore",
+    "character": null,
+    "restoration": "RST-007",
+    "label": "Tinker's machine wakes"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 31,
+      "angleDeg": 25
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-01"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-01",
+      "amountCU": 100,
+      "at": "PERCH-01"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 60,
+      "angleDeg": 45
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-02",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-02",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 45,
+      "angleDeg": 35
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

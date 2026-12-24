@@ -1,0 +1,304 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-03-04",
+  "chapter": 3,
+  "index": 4,
+  "titleKey": "level.lvl_03_04.title",
+  "title": "The Keeper's Door",
+  "tier": "Expert",
+  "type": "Story",
+  "difficulty": "Expert",
+  "parLaunches": 3,
+  "expectedMinutes": 9.0,
+  "targetFirstTry": "38%",
+  "music": "MUS-005",
+  "storyBefore": "STB-017",
+  "storyAfter": "STB-018",
+  "restoration": "RST-006",
+  "newElement": "Expert combination: relay channel, siphon, parcel cradle, port gate and Pocket Spring final launch",
+  "teaching": "Trigger Channel A to switch off the Siphon Root and send the parcel to its cradle; fill the port to open the next gate; land on the far platform, place your Pocket Spring and ride it to the archive's End Blossom.",
+  "summary": "The Archive's keeper door is a three-stage lock: Channel A wakes the mechanisms, the Keeper Port opens the gate, and a Pocket Spring on the far platform launches Pogo to the final shelf.",
+  "goalText": "Trigger Relay A, lock the parcel, fill the Keeper Port and ride a placed Pocket Spring to the End Blossom.",
+  "layout": "Start floor; middle platform top y=2.4 under a Siphon Root with the Keeper Port; gate blocks the gap to the far platform top y=3.6; socket sits near the far platform edge; End shelf at top y=5.0.",
+  "layoutNote": "The level is a visible three-beat staircase: middle platform, far platform, End shelf. Each stage lights one brass cat-face medallion on the archive door frame.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 (6.8, 3.6) channel A; receivers deactivate SIPH-01 (10.6, 3.4 r=2.2) and launch B1 from (16.0, 4.8) at 9.0 m/s, 55 degrees; CRADLE-01 (19.0, 6.4); PERCH-02 (10.6, 2.4); PORT-01 (10.0, 3.1) required 100, contact PERCH-02, opens GATE-01 at (12.3, 2.4, 0.5, 3.8); PERCH-03 (15.9, 3.6) on far platform x=14.2-17.8; SOCK-01 (16.8, 3.6), launch 38 degrees, 12.0 m/s, near PERCH-03; END (20.0, 5.0); setterKits=1.",
+  "solutionText": "Launch 1: charge 60 CU at 42 degrees; pass REL-A1, lock B1 in CRADLE-01, land at PERCH-02. Transfer 100 CU to PORT-01; GATE-01 opens. Launch 2: charge 42 CU at 45 degrees through the gate to PERCH-03. Place SOCK-01. Launch 3: charge 15 CU at 15 degrees onto the spring; socket launches Pogo at 38 degrees, 12.0 m/s to END. RST-006 plays.",
+  "psychRationale": "Mastery and relatedness: a multi-beat lock rewards planning across three previous verbs and closes on Odo lifting the door. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      20.0,
+      5.0
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 1,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        10.6,
+        2.4
+      ]
+    },
+    {
+      "id": "PERCH-03",
+      "pos": [
+        15.9,
+        3.6
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        20.0,
+        5.0
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 5.9,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 8.8,
+      "y": 1.7,
+      "w": 3.5,
+      "h": 0.7
+    },
+    {
+      "id": "S_far",
+      "x": 14.2,
+      "y": 2.9,
+      "w": 3.6,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 18.3,
+      "y": 4.3,
+      "w": 2.9,
+      "h": 0.7
+    },
+    {
+      "id": "S_post",
+      "x": 15.4,
+      "y": 4.1,
+      "w": 1.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-01",
+      "name": "Keeper Port",
+      "pos": [
+        10.0,
+        3.1
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-02"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        6.8,
+        3.6
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "deactivate_siphon",
+      "target": "SIPH-01"
+    },
+    {
+      "id": "RR-02",
+      "channel": "A",
+      "action": "launch_body",
+      "target": "B1",
+      "params": {
+        "speed": 9.0,
+        "angleDeg": 55
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "id": "SOCK-01",
+      "pos": [
+        16.8,
+        3.6
+      ],
+      "launchAngleDeg": 38,
+      "launchSpeed": 12.0,
+      "radius": 0.6,
+      "nearPerches": [
+        "PERCH-03"
+      ]
+    }
+  ],
+  "bodies": [
+    {
+      "id": "B1",
+      "kind": "archive_parcel",
+      "pos": [
+        16.0,
+        4.8
+      ],
+      "radius": 0.25
+    }
+  ],
+  "cradles": [
+    {
+      "id": "CRADLE-01",
+      "pos": [
+        19.0,
+        6.4
+      ],
+      "radius": 0.55,
+      "matchesBody": "B1"
+    }
+  ],
+  "siphons": [
+    {
+      "id": "SIPH-01",
+      "pos": [
+        10.6,
+        3.4
+      ],
+      "radius": 2.2,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "A"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        12.3,
+        2.4,
+        0.5,
+        3.8
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-01"
+    ],
+    "requiredCradles": [
+      "CRADLE-01"
+    ],
+    "requiredRelays": [
+      "REL-A1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "story_restore",
+    "character": null,
+    "restoration": "RST-006",
+    "label": "Archive of Tomorrows opens"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 60,
+      "angleDeg": 42
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "cradle",
+      "cradle": "CRADLE-01",
+      "body": "B1"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-01",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 42,
+      "angleDeg": 45
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-03"
+    },
+    {
+      "op": "place",
+      "socket": "SOCK-01",
+      "at": "PERCH-03"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 15,
+      "angleDeg": 15
+    },
+    {
+      "op": "socket_bounce",
+      "socket": "SOCK-01"
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

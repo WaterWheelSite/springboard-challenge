@@ -1,0 +1,273 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-03-03",
+  "chapter": 3,
+  "index": 3,
+  "titleKey": "level.lvl_03_03.title",
+  "title": "Siphon Switchback",
+  "tier": "Hard",
+  "type": "Standard",
+  "difficulty": "Hard",
+  "parLaunches": 2,
+  "expectedMinutes": 6.5,
+  "targetFirstTry": "48%",
+  "music": "MUS-005",
+  "storyBefore": "STB-016",
+  "storyAfter": null,
+  "restoration": null,
+  "newElement": "Resonant Gel ramp (restitution 1.08, +1.5 m/s normal boost) and Channel C multi-receiver relay",
+  "teaching": "One Channel C relay switches off the Siphon Root, fires a parcel toward its cradle and opens the route; after filling the port, launch onto the slanted Resonant Gel ramp for the stronger bounce to the End shelf.",
+  "summary": "A three-part Channel C switchback: disable a siphon, send a parcel to its cradle, fill the port, then use the Resonant Gel ramp to reach the high End shelf.",
+  "goalText": "Trigger Relay C, lock the parcel in its cradle, fill the Port, and reach the End Blossom using the Resonant Gel ramp.",
+  "layout": "Start floor left; middle island at top y=2.2 with siphoned contact perch and port; right high End shelf at top y=4.5; slanted Resonant Gel ramp at (15.4, 2.2) facing up-right; parcel cradle high right.",
+  "layoutNote": "Channel C uses violet colour plus star marks. Resonant Gel is violet jelly with concentric ripple bands and a small double-arrow icon.",
+  "objectsDetail": "START (2.0, 1.2); REL-C1 (7.8, 4.0) channel C; receivers: deactivate SIPH-C (at 12.0, 3.2 r=2.0), launch B1, open GATE-01? (not used); PERCH-02 (13.1, 2.2); PORT-01 (12.5, 2.9) required 100, contact PERCH-02, opens GATE-01 at (14.2, 2.2, 0.5, 4.2); RG-01 at (15.4, 2.4) normal (0.707, 0.707); B1 home (16.0, 2.5), launch speed 11.0 angle 60; CRADLE-C (18.6, 5.1); END (19.5, 4.5) on shelf top 4.5.",
+  "solutionText": "Launch 1: charge 70 CU at 42 degrees; pass REL-C1 and land at PERCH-02. Channel C switches off SIPH-C and sends B1 into CRADLE-C. Transfer 100 CU to PORT-01; GATE-01 opens. Launch 2: charge 30 CU at 30 degrees onto RG-01; the gel ramp lifts Pogo to END.",
+  "psychRationale": "Competence and synthesis: three earlier ideas (relay chains, siphon suppression, surface boosts) combine into one readable plan. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.5,
+      4.5
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        13.1,
+        2.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.5,
+        4.5
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 5.9,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 9.5,
+      "y": 1.5,
+      "w": 4.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 17.6,
+      "y": 3.8,
+      "w": 3.6,
+      "h": 0.7
+    }
+  ],
+  "pads": [
+    {
+      "id": "RG-01",
+      "kind": "resonant_gel",
+      "a": [
+        14.8,
+        2.3
+      ],
+      "b": [
+        16.0,
+        2.5
+      ],
+      "normal": [
+        0.707,
+        0.707
+      ],
+      "requiresChannel": null
+    }
+  ],
+  "energyPorts": [
+    {
+      "id": "PORT-01",
+      "name": "Switchback Port",
+      "pos": [
+        12.5,
+        2.9
+      ],
+      "requiredCU": 100,
+      "contactPerches": [
+        "PERCH-02"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-C1",
+      "pos": [
+        7.8,
+        4.0
+      ],
+      "radius": 0.38,
+      "channel": "C"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "C",
+      "action": "deactivate_siphon",
+      "target": "SIPH-C"
+    },
+    {
+      "id": "RR-02",
+      "channel": "C",
+      "action": "launch_body",
+      "target": "B1",
+      "params": {
+        "speed": 11.0,
+        "angleDeg": 60
+      }
+    }
+  ],
+  "sockets": [],
+  "bodies": [
+    {
+      "id": "B1",
+      "kind": "seed_parcel",
+      "pos": [
+        16.0,
+        2.5
+      ],
+      "radius": 0.25
+    }
+  ],
+  "cradles": [
+    {
+      "id": "CRADLE-C",
+      "pos": [
+        18.6,
+        5.1
+      ],
+      "radius": 0.55,
+      "matchesBody": "B1"
+    }
+  ],
+  "siphons": [
+    {
+      "id": "SIPH-C",
+      "pos": [
+        12.0,
+        3.2
+      ],
+      "radius": 2.0,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "C"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        14.2,
+        2.2,
+        0.5,
+        4.2
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-01"
+    ],
+    "requiredCradles": [
+      "CRADLE-C"
+    ],
+    "requiredRelays": [
+      "REL-C1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Switchback restored"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 70,
+      "angleDeg": 42
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-C1",
+      "by": "pogo"
+    },
+    {
+      "op": "cradle",
+      "cradle": "CRADLE-C",
+      "body": "B1"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-01",
+      "amountCU": 100,
+      "at": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 30,
+      "angleDeg": 30
+    },
+    {
+      "op": "pad_bounce",
+      "pad": "RG-01"
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

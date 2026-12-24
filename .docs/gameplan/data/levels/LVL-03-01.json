@@ -1,0 +1,214 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-03-01",
+  "chapter": 3,
+  "index": 1,
+  "titleKey": "level.lvl_03_01.title",
+  "title": "Unused Tomorrows",
+  "tier": "Medium",
+  "type": "Standard",
+  "difficulty": "Medium",
+  "parLaunches": 2,
+  "expectedMinutes": 5.0,
+  "targetFirstTry": "66%",
+  "music": "MUS-005",
+  "storyBefore": "STB-013",
+  "storyAfter": null,
+  "restoration": null,
+  "newElement": "Siphon Root charge-suppression field, switched off by its linked Relay Channel A",
+  "teaching": "The Siphon Root prevents charging at the middle perch. Aim through Relay A first to switch the root off, then land, fill the Archive Port and launch through the opened gate.",
+  "summary": "An Archive Wing is blocked by a Siphon Root and a gate. Pogo disables the root with Relay A, fills the 80 CU Archive Port, and crosses the opened gate to the End Blossom.",
+  "goalText": "Switch off SIPH-01, fill the Archive Port and reach the End Blossom.",
+  "layout": "Left launch floor; middle Archive platform at top y=2.4 with the Archive Port and Siphon Root; a tall gate blocks the right exit until the port fills; End platform right at top y=2.4.",
+  "layoutNote": "Active Siphon Root shows violet spiral suction lines and dims the charge meter with a lock icon; when off, thorns relax, lines vanish and the meter regains its warm cream ring.",
+  "objectsDetail": "START (2.0, 1.2); REL-A1 at (8.2, 4.2), channel A; SIPH-01 at (13.0, 3.0), radius 2.4, disabled by channel A; PERCH-01 (13.0, 2.4); PORT-ARCHIVE at (13.0, 3.1), required 80 CU, contact PERCH-01, opens GATE-01; GATE-01 at (15.4, 2.4, 0.5, 3.8); END (19.5, 2.4).",
+  "solutionText": "Launch 1: charge 70 CU at 45 degrees; pass REL-A1 (switching off SIPH-01) and land at PERCH-01. Transfer 80 CU to PORT-ARCHIVE; GATE-01 opens. Launch 2: charge 45 CU at 35 degrees through the gate to END.",
+  "psychRationale": "Competence and curiosity: a new rule (no charging in the root's pull) is solved by using a previously learned relay verb, rewarding synthesis. Evidence: Heuristic.",
+  "sample": false,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.5,
+      2.4
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-01",
+      "pos": [
+        13.0,
+        2.4
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.5,
+        2.4
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_left",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 6.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_mid",
+      "x": 10.8,
+      "y": 1.7,
+      "w": 4.4,
+      "h": 0.7
+    },
+    {
+      "id": "S_end",
+      "x": 17.0,
+      "y": 1.7,
+      "w": 4.2,
+      "h": 0.7
+    }
+  ],
+  "pads": [],
+  "energyPorts": [
+    {
+      "id": "PORT-ARCHIVE",
+      "name": "Archive Port",
+      "pos": [
+        13.0,
+        3.1
+      ],
+      "requiredCU": 80,
+      "contactPerches": [
+        "PERCH-01"
+      ],
+      "onFill": [
+        "open_gate:GATE-01"
+      ]
+    }
+  ],
+  "relays": [
+    {
+      "id": "REL-A1",
+      "pos": [
+        8.2,
+        4.2
+      ],
+      "radius": 0.38,
+      "channel": "A"
+    }
+  ],
+  "relayReceivers": [
+    {
+      "id": "RR-01",
+      "channel": "A",
+      "action": "deactivate_siphon",
+      "target": "SIPH-01"
+    }
+  ],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [
+    {
+      "id": "SIPH-01",
+      "pos": [
+        13.0,
+        3.0
+      ],
+      "radius": 2.4,
+      "blocksCharge": true,
+      "initiallyActive": true,
+      "deactivatedByChannel": "A"
+    }
+  ],
+  "gates": [
+    {
+      "id": "GATE-01",
+      "rect": [
+        15.4,
+        2.4,
+        0.5,
+        3.8
+      ],
+      "initiallyOpen": false
+    }
+  ],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [
+      "PORT-ARCHIVE"
+    ],
+    "requiredCradles": [],
+    "requiredRelays": [
+      "REL-A1"
+    ],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Archive wing open"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 70,
+      "angleDeg": 45
+    },
+    {
+      "op": "hit_relay",
+      "relay": "REL-A1",
+      "by": "pogo"
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-01"
+    },
+    {
+      "op": "transfer",
+      "port": "PORT-ARCHIVE",
+      "amountCU": 80,
+      "at": "PERCH-01"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 45,
+      "angleDeg": 35
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}

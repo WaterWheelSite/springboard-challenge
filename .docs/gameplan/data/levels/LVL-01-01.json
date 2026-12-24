@@ -1,0 +1,150 @@
+{
+  "schema": "spring-level/1",
+  "id": "LVL-01-01",
+  "chapter": 1,
+  "index": 1,
+  "titleKey": "level.lvl_01_01.title",
+  "title": "First Compression",
+  "tier": "Tutorial",
+  "type": "Tutorial",
+  "difficulty": "Tutorial",
+  "parLaunches": 2,
+  "expectedMinutes": 2.0,
+  "targetFirstTry": "95%",
+  "music": "MUS-003",
+  "storyBefore": "STB-001",
+  "storyAfter": "STB-002",
+  "restoration": null,
+  "newElement": "Compression, directional launch, trajectory preview and landing on perches",
+  "teaching": "Hold to compress Pogo, aim with the pointer, release to launch through the workshop doorway, then launch again to the high End Blossom.",
+  "summary": "Pogo wakes on the practice floor and takes two short launches through a brass doorway to an End Blossom on the right shelf.",
+  "goalText": "Reach the End Blossom on the right shelf.",
+  "layout": "Full workshop floor with a low brass wall across the middle; a 1.0 m high doorway at y=2.2-3.2 lets a launched Pogo pass through. A raised End ledge sits on the right.",
+  "layoutNote": "All coordinates in metres, origin bottom-left of a 22.0 x 12.4 room; top-left 45-degree lighting. The doorway silhouette and a soft gold trail arrow teach the route without text.",
+  "objectsDetail": "Start perch START at (2.0, 1.2); mid floor perch PERCH-02 at (14.0, 1.2); End Blossom END at (19.2, 2.9) on ledge S_end. No energy ports, relays, sockets or movable bodies.",
+  "solutionText": "Launch 1: charge 85 CU, aim 24 degrees, pass through the brass doorway, land at PERCH-02. Launch 2: charge 50 CU, aim 55 degrees, land on the End Blossom.",
+  "psychRationale": "Competence and autonomy: the first action gives immediate physical feedback and full control of angle and charge with no timer or fail pressure. Evidence: Heuristic.",
+  "sample": true,
+  "room": {
+    "width": 22.0,
+    "height": 12.4,
+    "gravity": 16.0
+  },
+  "start": {
+    "id": "START",
+    "pos": [
+      2.0,
+      1.2
+    ],
+    "radius": 0.55
+  },
+  "endPerch": {
+    "id": "END",
+    "pos": [
+      19.2,
+      2.9
+    ],
+    "radius": 0.6
+  },
+  "setterKits": 0,
+  "perches": [
+    {
+      "id": "START",
+      "pos": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "PERCH-02",
+      "pos": [
+        14.0,
+        1.2
+      ]
+    },
+    {
+      "id": "END",
+      "pos": [
+        19.2,
+        2.9
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "id": "S_floor",
+      "x": 0.6,
+      "y": 0.5,
+      "w": 20.8,
+      "h": 0.7
+    },
+    {
+      "id": "S_wall_low",
+      "x": 10.5,
+      "y": 1.2,
+      "w": 0.6,
+      "h": 1.0
+    },
+    {
+      "id": "S_wall_high",
+      "x": 10.5,
+      "y": 3.2,
+      "w": 0.6,
+      "h": 4.8
+    },
+    {
+      "id": "S_end",
+      "x": 18.0,
+      "y": 2.3,
+      "w": 3.0,
+      "h": 0.6
+    }
+  ],
+  "pads": [],
+  "energyPorts": [],
+  "relays": [],
+  "relayReceivers": [],
+  "sockets": [],
+  "bodies": [],
+  "cradles": [],
+  "siphons": [],
+  "gates": [],
+  "bridges": [],
+  "goal": {
+    "requiredPorts": [],
+    "requiredCradles": [],
+    "requiredRelays": [],
+    "requirePogoEnd": true
+  },
+  "completion": {
+    "type": "reach_exit",
+    "character": null,
+    "restoration": null,
+    "label": "Workshop exit reached"
+  },
+  "starRules": {
+    "one": "Complete the level goal.",
+    "two": "Complete the level with zero manual Resets and zero auto-recalls.",
+    "three": "Complete with zero Resets and zero auto-recalls AND complete with player-initiated launches <= parLaunches."
+  },
+  "canonicalSolution": [
+    {
+      "op": "launch",
+      "chargeCU": 85,
+      "angleDeg": 24
+    },
+    {
+      "op": "land",
+      "perch": "PERCH-02"
+    },
+    {
+      "op": "launch",
+      "chargeCU": 50,
+      "angleDeg": 55
+    },
+    {
+      "op": "end_at",
+      "perch": "END"
+    }
+  ]
+}
